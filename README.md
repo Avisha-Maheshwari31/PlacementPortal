@@ -210,3 +210,5 @@ Preferred communication style: Simple, everyday language.
 **Third-Party Services:**
 - Neon Database (serverless PostgreSQL hosting)
 - Google Fonts (Inter, Roboto, Poppins fonts)
+#   P l a c e m e n t P o r t a l  
+ 
